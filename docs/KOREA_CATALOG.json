@@ -1,0 +1,22 @@
+{
+  "retrieved_date": "2026-12-01",
+  "source": "https://download.geonames.org/export/dump/KR.zip",
+  "source_zip_sha256": "bc9ba31b2f5370db4609bfa67e8957b850c6421f1d89aac6096ab8b918e79fdd",
+  "asset_sha256": "180c68afb99e9e10d56a7cbe4c70ea19ecd165fdcb9dae25fe4e034e5b0f8c92",
+  "records": 69437,
+  "regions": 17,
+  "features": {
+    "PPLC": 1,
+    "PPLA": 16,
+    "ADM2": 229,
+    "PPLA2": 32,
+    "PPL": 59254,
+    "ADM3": 3412,
+    "PPLA3": 151,
+    "PPLX": 938,
+    "ADM4": 3239,
+    "PPLL": 2160,
+    "PPLA4": 5
+  },
+  "coverage": "Populated places plus current ADM2/3/4 records in GeoNames KR; not an official exhaustive or deduplicated municipal register."
+}

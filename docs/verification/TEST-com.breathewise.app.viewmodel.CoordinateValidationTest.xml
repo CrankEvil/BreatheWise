@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.breathewise.app.viewmodel.CoordinateValidationTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-01T09:28:36" hostname="e2b.local" time="0.01">
+  <properties/>
+  <testcase name="rejectsEmptyNamesAndInvalidNumbers" classname="com.breathewise.app.viewmodel.CoordinateValidationTest" time="0.002"/>
+  <testcase name="trimsInputAndLimitsLabelLength" classname="com.breathewise.app.viewmodel.CoordinateValidationTest" time="0.001"/>
+  <testcase name="rejectsNaNAndInfinityFromPastedInput" classname="com.breathewise.app.viewmodel.CoordinateValidationTest" time="0.004"/>
+  <testcase name="acceptsValidKoreanAndNegativeCoordinates" classname="com.breathewise.app.viewmodel.CoordinateValidationTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

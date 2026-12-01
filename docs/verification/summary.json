@@ -1,0 +1,84 @@
+{
+  "version": "1.2.0",
+  "version_code": 3,
+  "application_id": "com.breathewise.app",
+  "verified_at_utc": "2026-12-01T09:30:17.941697+00:00",
+  "build": "PASS",
+  "clean_build": true,
+  "tests": 48,
+  "failures": 0,
+  "errors": 0,
+  "suites": [
+    {
+      "name": "com.breathewise.app.data.KoreaLocationCatalogTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.breathewise.app.repository.ActivityAdvisorEngineTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.breathewise.app.repository.EnvironmentRepositoryTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.breathewise.app.repository.ForecastAnalyticsTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.breathewise.app.repository.OpenMeteoParsingTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.breathewise.app.repository.SummaryAndModelsTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.breathewise.app.viewmodel.CoordinateValidationTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "lint_errors": 0,
+  "lint_warnings": 37,
+  "lint_issue_counts": {
+    "AndroidGradlePluginVersion": 3,
+    "GradleDependency": 33,
+    "ObsoleteSdkInt": 1
+  },
+  "instrumentation_cases_compiled": 5,
+  "instrumentation_cases_executed": 0,
+  "device_acceptance": "NOT RUN",
+  "apk_signature": "PASS",
+  "source_tree_sha256": "3a016c17211790249c89603db4e036c940ddf93351e71405d1da69a08bceb322",
+  "apks": {
+    "BreatheWise-1.2.0-debug.apk": {
+      "bytes": 15947779,
+      "sha256": "510541f85a6d9f0f3dad35ffac2450af9df5e4719bcfa164bbf335d45e501ae9"
+    },
+    "BreatheWise-1.2.0-debug-androidTest.apk": {
+      "bytes": 993382,
+      "sha256": "a417e6d1f34d021f62c206bbde444567cc2ea38b48fca83b32bc8343edf9476a"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "api": "air",
+    "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=35.5384&longitude=129.3114&timezone=auto&forecast_days=2&current=us_aqi%2Ceuropean_aqi%2Cpm2_5%2Cpm10%2Cozone&hourly=us_aqi%2Ceuropean_aqi%2Cpm2_5%2Cpm10%2Cozone",
+    "attempted_at_utc": "2026-12-01T09:27:46.329362+00:00",
+    "status": 200,
+    "current_fields": [
+      "time",
+      "interval",
+      "us_aqi",
+      "european_aqi",
+      "pm2_5",
+      "pm10",
+      "ozone"
+    ],
+    "hourly_count": 48,
+    "timezone": "Asia/Seoul",
+    "result": "PASS: real endpoint returned JSON"
+  },
+  {
+    "api": "weather",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=35.5384&longitude=129.3114&timezone=auto&forecast_days=2&current=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cprecipitation%2Cweather_code&hourly=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cprecipitation_probability%2Cprecipitation%2Cweather_code",
+    "attempted_at_utc": "2026-12-01T09:27:46.329965+00:00",
+    "status": 200,
+    "current_fields": [
+      "time",
+      "interval",
+      "temperature_2m",
+      "relative_humidity_2m",
+      "wind_speed_10m",
+      "precipitation",
+      "weather_code"
+    ],
+    "hourly_count": 48,
+    "timezone": "Asia/Seoul",
+    "result": "PASS: real endpoint returned JSON"
+  }
+]

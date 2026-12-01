@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.breathewise.app.data.KoreaLocationCatalogTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-01T09:28:35" hostname="e2b.local" time="1.349">
+  <properties/>
+  <testcase name="englishSearchIsCaseAccentSpacingAndPunctuationInsensitive" classname="com.breathewise.app.data.KoreaLocationCatalogTest" time="1.036"/>
+  <testcase name="malformedRowIsRejected" classname="com.breathewise.app.data.KoreaLocationCatalogTest" time="0.001"/>
+  <testcase name="majorCitiesBeyondOldPresetsArePresent" classname="com.breathewise.app.data.KoreaLocationCatalogTest" time="0.087"/>
+  <testcase name="koreanAndEnglishFindSameUlsan" classname="com.breathewise.app.data.KoreaLocationCatalogTest" time="0.005"/>
+  <testcase name="noResultsIsEmptyAndAllResultsRemainReachable" classname="com.breathewise.app.data.KoreaLocationCatalogTest" time="0.035"/>
+  <testcase name="fullCatalogHasUniqueIdsAndAll17Regions" classname="com.breathewise.app.data.KoreaLocationCatalogTest" time="0.085"/>
+  <testcase name="nonFiniteCoordinatesAreRejected" classname="com.breathewise.app.data.KoreaLocationCatalogTest" time="0.001"/>
+  <testcase name="savedLocationRetainsStableIdCoordinatesAndRegion" classname="com.breathewise.app.data.KoreaLocationCatalogTest" time="0.012"/>
+  <testcase name="provinceFilterNeverLeaksOtherRegions" classname="com.breathewise.app.data.KoreaLocationCatalogTest" time="0.078"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

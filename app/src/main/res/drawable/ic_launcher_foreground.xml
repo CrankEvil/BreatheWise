@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist leaf & breeze mark -->
+    <path
+        android:fillColor="#F7F8F5"
+        android:pathData="M54,24 C69,24 79,36 77,52 C75,67 62,76 47,76 C37,76 31,70 31,61 C31,45 41,28 54,24 Z" />
+    <path
+        android:fillColor="#134E4A"
+        android:pathData="M43,66 C48,55 56,45 65,37 C63,46 56,56 46,68 Z" />
+    <path
+        android:strokeColor="#99F6E4"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M28,80 Q44,75 60,80 T82,78" />
+</vector>

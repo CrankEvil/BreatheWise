@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.breathewise.app.repository.EnvironmentRepositoryTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-01T09:28:36" hostname="e2b.local" time="0.138">
+  <properties/>
+  <testcase name="cacheWriteFailureDoesNotHideLiveResponse" classname="com.breathewise.app.repository.EnvironmentRepositoryTest" time="0.103"/>
+  <testcase name="exhaustedForecastDoesNotWrapBackToYesterday" classname="com.breathewise.app.repository.EnvironmentRepositoryTest" time="0.005"/>
+  <testcase name="cancellationPropagatesInsteadOfBecomingANetworkError" classname="com.breathewise.app.repository.EnvironmentRepositoryTest" time="0.007"/>
+  <testcase name="manualRefreshBypassesFreshCache" classname="com.breathewise.app.repository.EnvironmentRepositoryTest" time="0.005"/>
+  <testcase name="bothApisFailWithMatchingCacheReturnsHistoricalFallback" classname="com.breathewise.app.repository.EnvironmentRepositoryTest" time="0.003"/>
+  <testcase name="freshCacheAvoidsRequestsAndIsLabeledCached" classname="com.breathewise.app.repository.EnvironmentRepositoryTest" time="0.003"/>
+  <testcase name="cacheForDifferentCityIsNeverReturned" classname="com.breathewise.app.repository.EnvironmentRepositoryTest" time="0.002"/>
+  <testcase name="partialWeatherDoesNotInventAirQuality" classname="com.breathewise.app.repository.EnvironmentRepositoryTest" time="0.005"/>
+  <testcase name="mismatchedHourlyArraysPreserveMissingValues" classname="com.breathewise.app.repository.EnvironmentRepositoryTest" time="0.0"/>
+  <testcase name="partialSuccessKeepsOnlyFreshAirAndWarnsAboutMissingWeather" classname="com.breathewise.app.repository.EnvironmentRepositoryTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

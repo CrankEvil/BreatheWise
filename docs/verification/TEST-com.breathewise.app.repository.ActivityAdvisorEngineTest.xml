@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.breathewise.app.repository.ActivityAdvisorEngineTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-01T09:28:36" hostname="e2b.local" time="0.091">
+  <properties/>
+  <testcase name="pastHoursAreNotSuggested" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.031"/>
+  <testcase name="bestWindowIsUnavailableWhenRequiredForecastFieldsAreMissing" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.001"/>
+  <testcase name="airWithoutRequiredWeatherIsUnavailable" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.001"/>
+  <testcase name="highAqiLimitsJoggingAndCycling" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.014"/>
+  <testcase name="windowIsExactlyOneHourEvenIfFollowingForecastIsMissing" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.023"/>
+  <testcase name="bestUpcomingWindowSelectsLowestPenaltyHour" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.003"/>
+  <testcase name="missingValuesReturnUnavailableInsteadOfTreatingNullAsZero" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.001"/>
+  <testcase name="futureDatedSnapshotIsNotTrusted" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.0"/>
+  <testcase name="severeWeatherReasonIsNotTruncatedBehindAirReasons" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.004"/>
+  <testcase name="adverseHoursAreNotSuggestedJustBecauseTheyAreLeastBad" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.001"/>
+  <testcase name="thunderstormLimitsEveryActivity" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.001"/>
+  <testcase name="temperatureWithoutAirQualityDoesNotProduceSafeRecommendation" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.0"/>
+  <testcase name="staleCacheDoesNotClaimCurrentSuitability" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.0"/>
+  <testcase name="cleanAirAndMildWeatherRecommendsAllActivities" classname="com.breathewise.app.repository.ActivityAdvisorEngineTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.breathewise.app-debug-62:/drawable_guide_particles.xml.flat",
+        "source": "com.breathewise.app-main-64:/drawable/guide_particles.xml"
+    },
+    {
+        "merged": "com.breathewise.app-debug-62:/xml_data_extraction_rules.xml.flat",
+        "source": "com.breathewise.app-main-64:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.breathewise.app-debug-62:/drawable_guide_air.xml.flat",
+        "source": "com.breathewise.app-main-64:/drawable/guide_air.xml"
+    },
+    {
+        "merged": "com.breathewise.app-debug-62:/drawable_guide_forecast.xml.flat",
+        "source": "com.breathewise.app-main-64:/drawable/guide_forecast.xml"
+    },
+    {
+        "merged": "com.breathewise.app-debug-62:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.breathewise.app-main-64:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.breathewise.app-debug-62:/xml_backup_rules.xml.flat",
+        "source": "com.breathewise.app-main-64:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.breathewise.app-debug-62:/drawable_guide_cache.xml.flat",
+        "source": "com.breathewise.app-main-64:/drawable/guide_cache.xml"
+    },
+    {
+        "merged": "com.breathewise.app-debug-62:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.breathewise.app-main-64:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.breathewise.app-debug-62:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.breathewise.app-main-64:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.breathewise.app-debug-62:/drawable_guide_weather.xml.flat",
+        "source": "com.breathewise.app-main-64:/drawable/guide_weather.xml"
+    },
+    {
+        "merged": "com.breathewise.app-debug-62:/drawable_guide_sun.xml.flat",
+        "source": "com.breathewise.app-main-64:/drawable/guide_sun.xml"
+    },
+    {
+        "merged": "com.breathewise.app-debug-62:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.breathewise.app-main-64:/drawable/ic_launcher_background.xml"
+    }
+]

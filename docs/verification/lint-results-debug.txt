@@ -1,0 +1,136 @@
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:2: Warning: A newer version of com.android.application than 8.9.1 is available: 9.5.3. (There is also a newer version of 8.9.𝑥 available, if upgrading to 9.5.3 is difficult: 8.9.3) [AndroidGradlePluginVersion]
+agp = "8.9.1"
+      ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:2: Warning: A newer version of com.android.application than 8.9.1 is available: 9.5.3. (There is also a newer version of 8.9.𝑥 available, if upgrading to 9.5.3 is difficult: 8.9.3) [AndroidGradlePluginVersion]
+agp = "8.9.1"
+      ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:2: Warning: A newer version of com.android.application than 8.9.1 is available: 9.5.3. (There is also a newer version of 8.9.𝑥 available, if upgrading to 9.5.3 is difficult: 8.9.3) [AndroidGradlePluginVersion]
+agp = "8.9.1"
+      ~~~~~~~
+
+   Explanation for issues of type "AndroidGradlePluginVersion":
+   This detector looks for usage of the Android Gradle Plugin where the
+   version you are using is not the current stable release. Using older
+   versions is fine, and there are cases where you deliberately want to stick
+   with an older version. However, you may simply not be aware that a more
+   recent version is available, and that is what this lint check helps find.
+
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:4: Warning: A newer version of androidx.core:core-ktx than 1.16.0 is available: 1.19.1 [GradleDependency]
+coreKtx = "1.16.0"
+          ~~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:4: Warning: A newer version of androidx.core:core-ktx than 1.16.0 is available: 1.19.1 [GradleDependency]
+coreKtx = "1.16.0"
+          ~~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:4: Warning: A newer version of androidx.core:core-ktx than 1.16.0 is available: 1.19.1 [GradleDependency]
+coreKtx = "1.16.0"
+          ~~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:5: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+lifecycle = "2.8.7"
+            ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:5: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+lifecycle = "2.8.7"
+            ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:5: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+lifecycle = "2.8.7"
+            ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:5: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.7 is available: 2.11.1 [GradleDependency]
+lifecycle = "2.8.7"
+            ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:5: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.7 is available: 2.11.1 [GradleDependency]
+lifecycle = "2.8.7"
+            ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:5: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.7 is available: 2.11.1 [GradleDependency]
+lifecycle = "2.8.7"
+            ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:5: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+lifecycle = "2.8.7"
+            ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:5: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+lifecycle = "2.8.7"
+            ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:5: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.11.1 [GradleDependency]
+lifecycle = "2.8.7"
+            ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:6: Warning: A newer version of androidx.activity:activity-compose than 1.10.1 is available: 1.13.0 [GradleDependency]
+activityCompose = "1.10.1"
+                  ~~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:6: Warning: A newer version of androidx.activity:activity-compose than 1.10.1 is available: 1.13.0 [GradleDependency]
+activityCompose = "1.10.1"
+                  ~~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:6: Warning: A newer version of androidx.activity:activity-compose than 1.10.1 is available: 1.13.0 [GradleDependency]
+activityCompose = "1.10.1"
+                  ~~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:7: Warning: A newer version of androidx.compose:compose-bom than 2025.05.00 is available: 2026.11.01 [GradleDependency]
+composeBom = "2025.05.00"
+             ~~~~~~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:7: Warning: A newer version of androidx.compose:compose-bom than 2025.05.00 is available: 2026.11.01 [GradleDependency]
+composeBom = "2025.05.00"
+             ~~~~~~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:7: Warning: A newer version of androidx.compose:compose-bom than 2025.05.00 is available: 2026.11.01 [GradleDependency]
+composeBom = "2025.05.00"
+             ~~~~~~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:8: Warning: A newer version of androidx.navigation:navigation-compose than 2.9.0 is available: 2.10.2 [GradleDependency]
+navigationCompose = "2.9.0"
+                    ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:8: Warning: A newer version of androidx.navigation:navigation-compose than 2.9.0 is available: 2.10.2 [GradleDependency]
+navigationCompose = "2.9.0"
+                    ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:8: Warning: A newer version of androidx.navigation:navigation-compose than 2.9.0 is available: 2.10.2 [GradleDependency]
+navigationCompose = "2.9.0"
+                    ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:12: Warning: A newer version of androidx.datastore:datastore-preferences than 1.1.7 is available: 1.3.0 [GradleDependency]
+datastore = "1.1.7"
+            ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:12: Warning: A newer version of androidx.datastore:datastore-preferences than 1.1.7 is available: 1.3.0 [GradleDependency]
+datastore = "1.1.7"
+            ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:12: Warning: A newer version of androidx.datastore:datastore-preferences than 1.1.7 is available: 1.3.0 [GradleDependency]
+datastore = "1.1.7"
+            ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:14: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.10.1 is available: 1.10.2 [GradleDependency]
+coroutinesTest = "1.10.1"
+                 ~~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:14: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.10.1 is available: 1.10.2 [GradleDependency]
+coroutinesTest = "1.10.1"
+                 ~~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:14: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.10.1 is available: 1.10.2 [GradleDependency]
+coroutinesTest = "1.10.1"
+                 ~~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:16: Warning: A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0 [GradleDependency]
+junitExt = "1.2.1"
+           ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:16: Warning: A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0 [GradleDependency]
+junitExt = "1.2.1"
+           ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:16: Warning: A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0 [GradleDependency]
+junitExt = "1.2.1"
+           ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:17: Warning: A newer version of androidx.test.espresso:espresso-core than 3.6.1 is available: 3.7.0 [GradleDependency]
+espressoCore = "3.6.1"
+               ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:17: Warning: A newer version of androidx.test.espresso:espresso-core than 3.6.1 is available: 3.7.0 [GradleDependency]
+espressoCore = "3.6.1"
+               ~~~~~~~
+/home/user/BreatheWise-Korea/gradle/libs.versions.toml:17: Warning: A newer version of androidx.test.espresso:espresso-core than 3.6.1 is available: 3.7.0 [GradleDependency]
+espressoCore = "3.6.1"
+               ~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/home/user/BreatheWise-Korea/app/src/main/res/mipmap-anydpi-v26: Warning: This folder configuration (v26) is unnecessary; minSdkVersion is 26. Merge all the resources in this folder into mipmap-anydpi. [ObsoleteSdkInt]
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+0 errors, 37 warnings
